@@ -18,14 +18,17 @@
 	<body>
 
 		<!-- Navigation -->
-				@{
-		var selection = Umbraco.ContentAtRoot().FirstOrDefault()
-			.Children()
-			.Where(x => x.IsVisible());
-		}
+			@{
+    var selection = Umbraco.ContentAtRoot()
+        .FirstOrDefault()?
+        .Children()
+        .Where(x => x.IsVisible())        // only visible pages
+        .OrderByDescending(x => x.SortOrder); // descending sort order
+}
+
 		<div class="container">
 			<nav class="navbar navbar-expand navbar-light">
-				<a class="navbar-brand font-weight-bold" href="/">UmbracoTV</a>
+				<a class="navbar-brand font-weight-bold" href="/">Brickworld</a>
 				<!-- Links -->
 				<ul class="navbar-nav">
 					@foreach (var item in selection)

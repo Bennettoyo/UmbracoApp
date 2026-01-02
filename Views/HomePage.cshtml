@@ -4,104 +4,140 @@
 	Layout = "master.cshtml";
 }
 
-		
-		<!-- Jumbotron, w title -->
-		<div class="jumbotron text-center jumbotron-fluid">
-			<div class="container">
-				<h1 class="display-1">@Model.Value("pageTitle")</h1>
-				<p>And this is <span class="font-weight-bold">only</span> the beginning.</p>
-			</div>
-		</div>
 
-		<!-- This is where we're going to render our content -->
-		
-		<div class="container">
+<!-- Jumbotron, w title -->
+<div class="jumbotron text-center jumbotron-fluid">
+    <div class="container">
+        <h1 class="display-1">@Model.Value("pageTitle")</h1>
+        <p>Keep <span class="font-weight-bold">on </span> brickin'.</p>
+    </div>
+</div>
 
-			<div class="row section">
-				<div class="col-md-12">
+<!-- This is where we're going to render our content -->
 
-				@Model.Value("bodyText")
+<div class="container">
 
-				</div>				
-			</div>
+    <div class="row section">
+        <div class="col-md-12">
 
-		</div>
+            @Model.Value("bodyText")
 
-		<!-- Grey Banner -->
-		<div class="container-fluid grey-bg">
-			<div class="container">
-				<div class="row section">
-					<div class="col-md-8">
-						<h2>A flexible CMS - do things your way</h2>
-						<p>The Umbraco source code is free and available for download either as a ZIP file or via NuGet under the MIT license, so you can <a href="#">start crafting websites in Umbraco today</a>. 
-						Need to build a site with multiple 3rd party extensions and customized add-ons? No problem. Need to build a simple site with a straightforward contact form? No problem.</p>
-						<p>Whatever type or scale of your project, Umbraco will be able to handle it - and the cherry on top; with Umbraco’s well-known editor friendly UI, 
-							no matter how complex a site you’re building, you know that your editors will still find it a breeze to edit. Oh, and the cherry on top of the cherry - 
-							there's <span class="font-weight-bold">no need for you to spend time learning a new coding or templating language as Umbraco is based on C#, javaScript and Razor</span>. </p>
-					</div>
-					<div class="col-md-4">
-						<img src="/images/community.png" class="img-fluid" alt="Community illustration">
-					</div>
-				</div>
-			</div>
-		</div>
+        </div>
+    </div>
 
-		<!-- Blog section -->
-		<div class="container">
+</div>
 
-			<div class="row section">
-				<div class="col-md-12">
-					<h1>Latest from the blog</h1>
-				</div>
+<!-- Grey Banner -->
+<div class="container-fluid grey-bg">
+    <div class="container">
+        <div class="row section">
+            <div class="col-md-8">
+                <h2>Built for creativity – play your way</h2>
 
-				<!-- Blog Post query goes here. -->
-				<div class="col-md-4">
-					<div class="box-blog">
-						<a href="Blogpost.html"><div class="blog-promoImage" style="background-image:url('/images/u_product_roadmap_white-1.png')"></div></a>
-						<h5>Product Update - Deploying Deploy 3.3</h5>
-						<p class="blog-meta">January 20th 2020 - by Sofie Toft</p>
-						<p>The end of 2019 is approaching and with this, also the last Product Update of the year. 
-							Let’s have a look at what we’ve been working on and what you can expect in the near future.</p>
-					</div>
-					<a href="Blogpost.html" class="btn btn-inverted">Read more >></a>
-				</div>
-				<div class="col-md-4">
-					<div class="box-blog">
-						<a href="#"><div class="blog-promoImage" style="background-image:url('/images/Press.jpg')"></div></a>
-						<h5>Umbraco <3 YouTube</h5>
-						<p class="blog-meta">January 20th 2020 - by Sofie Toft</p>
-						<p>The end of 2019 is approaching and with this, also the last Product Update of the year. 
-							Let’s have a look at what we’ve been working on and what you can expect in the near future.</p>
-					</div>
-					<a href="#" class="btn btn-inverted">Read more >></a>
-				</div>
-				<div class="col-md-4">
-					<div class="box-blog">
-						<a href="#"><div class="blog-promoImage" style="background-image:url('/images/sofie-hammock.jpg')"></div></a>
-						<h5>A day in a Documentation Curators life</h5>
-						<p class="blog-meta">January 20th 2020 - by Sofie Toft</p>
-						<p>The end of 2019 is approaching and with this, also the last Product Update of the year. 
-							Let’s have a look at what we’ve been working on and what you can expect in the near future.</p>
-					</div>
-					<a href="#" class="btn btn-inverted blog-box-btn">Read more >></a>
-				</div>
-			</div>
+                <p>
+                    BrickWorld Adventures is designed to be flexible, welcoming, and fun for everyone. Whether you want to build for five minutes or lose yourself in bricks for hours, you’re free to explore at your own pace.
+                    No strict routes. No right or wrong way to play. Just creativity.
+                </p>
 
-		</div>
+                <p>
+                    From hands-on build zones to detailed large-scale displays, BrickWorld adapts to how <em>you</em> want to experience it.
+                    Visiting with family? Great. Coming with friends? Perfect. Prefer quiet, focused building? We’ve got space for that too.
+                </p>
 
-		<!-- Call to Action -->
-		<div class="container-fluid orange-bg">
-			<div class="container">
+                <p>
+                    And the best part? You don’t need to be a Lego expert to enjoy it.
+                    <span class="font-weight-bold">
+                        BrickWorld is built around curiosity, imagination, and play — not instructions or experience.
+                    </span>
+                    If you can stack a brick, you’re already doing it right.
+                </p>
+            </div>
 
-				<div class="row section">
-					<div class="col-md-12 text-center">
-						<h1>How to continue your Umbraco journey</h1>
-						<p>What’s next? We have gathered the 3 best ways for you to go on from here ensuring you get the best start to your Umbraco journey: <br/><br/></p>
-						<a href="#" class="btn btn-inverted-orange" role="button">3 ways to start your Umbraco Journey >></a>
-					</div>
-				</div>
-	
-			</div>
-		</div>
+            <div class="col-md-4">
+                <img src="/images/lego-display.jfif" class="img-fluid" alt="BrickWorld Lego display">
+            </div>
+        </div>
+    </div>
+</div>
 
-		
+
+<!-- Blog section -->
+<div class="container">
+
+    <div class="row section">
+        <div class="col-md-12">
+            <h1>Latest from BrickWorld</h1>
+        </div>
+
+        <!-- Blog Post query goes here. -->
+        <div class="col-md-4">
+            <div class="box-blog">
+                <a>
+                    <div class="blog-promoImage" style="background-image:url('/images/lego1.jpg')"></div>
+                </a>
+                <h5>Inside the BrickWorld Rollercoaster</h5>
+                <p class="blog-meta">March 12th 2026 – by the BrickWorld Team</p>
+                <p>
+                    Take a behind-the-scenes look at how our most popular ride was designed and built.
+                    From early sketches to the final brick, discover what makes the BrickWorld Rollercoaster a visitor favourite.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="box-blog">
+                <a>
+                    <div class="blog-promoImage" style="background-image: url('/images/lego2.webp') "></div>
+                </a>
+                <h5>Expanding Mini Brick City</h5>
+                <p class="blog-meta">March 5th 2026 – by the BrickWorld Team</p>
+                <p>
+                    Our miniature city keeps growing.
+                    This update explores the newest buildings, hidden details, and interactive elements added to Mini Brick City this season.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="box-blog">
+                <a>
+                    <div class="blog-promoImage" style="background-image: url('/images/lego3.webp')"></div>
+                </a>
+                <h5>Workshops, Builds, and Big Ideas</h5>
+                <p class="blog-meta">February 26th 2026 – by the BrickWorld Team</p>
+                <p>
+                    From guided sessions to free-build creativity, our workshops are where ideas really come to life.
+                    Here’s a look at what visitors have been building — and what’s coming next.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Call to Action -->
+<div class="container-fluid orange-bg">
+    <div class="container">
+
+        <div class="row section">
+            <div class="col-md-12 text-center">
+                <h1>Ready to start your BrickWorld adventure?</h1>
+
+                <p>
+                    Whether you’re planning a family day out, a creative escape, or your very first visit,
+                    BrickWorld is waiting to be explored.
+                    Build, play, discover, and create memories — all in one colourful world of bricks.
+                    <br /><br />
+                </p>
+
+                <a href="https://www.legoland.co.uk/" class="btn btn-inverted-orange" role="button">
+                    Book your visit >>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
